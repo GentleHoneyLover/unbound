@@ -9,7 +9,7 @@
 An Unbound Docker image based on [alpinelinux/unbound image](https://hub.docker.com/r/alpinelinux/unbound/tags) with root.hints and config file included. 
 
 <p align="center">
-  <img width="100" src="https://nlnetlabs.nl/static/logos/Unbound/Mark_Unbound_FC_Shaded.svg" alt="Unbound"><br><br>
+  <img width="300" src="https://nlnetlabs.nl/static/logos/Unbound/unbound-logo-light.svg" alt="Unbound"><br><br>
 </p>
 
 ## What is Unbound
